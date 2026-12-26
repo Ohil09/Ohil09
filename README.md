@@ -12,6 +12,7 @@ Alongside the project, I solve data structure and algorithm problems in C++ and 
 
 | Project | What I built |
 | --- | --- |
+| [Study Desk](https://github.com/Ohil09/Study-desk) | A full-stack study planner with private notes, tasks, a calendar, and a focus timer. Task deadlines appear automatically on the calendar alongside scheduled events. Users can link a focus session to a task and review their session history. Built with React, Node.js, Express, and MongoDB, and hosted on Render with MongoDB Atlas. [Live demo](https://study-desk-qeb1.onrender.com/) |
 | [CampusEvent](https://github.com/Ohil09/campus-event-management) | Students register for events and apply for volunteer roles. Organizers review applications and feedback, while administrators oversee events and accounts. Built with PHP and MariaDB. |
 | [Blood Donor Management System](https://github.com/Ohil09/Blood_Donor_Management_System) | My final-year BCA project connects donor requests with hospital blood inventories. Hospital staff can record donations, spot low stock, and coordinate exchanges between hospitals. Built with Python, Flask, and MongoDB. |
 | [Twisted Trails](https://github.com/Ohil09/Maze-Game) | A browser puzzle I built for a BCA exhibition. Players arrange move and turn commands before sending a kart through the maze. Precision mode challenges them to find the shortest route. [Play the game](https://ohil09.github.io/Maze-Game/) |
@@ -23,9 +24,9 @@ Alongside the project, I solve data structure and algorithm problems in C++ and 
 | Area | What I've used |
 | --- | --- |
 | Programming | C++, Python, Java, PHP, JavaScript |
-| Web interfaces | HTML, CSS, Tailwind CSS, Bootstrap, Jinja templates |
-| Backend and databases | Flask, SQL, PL/SQL, MariaDB, MongoDB, Oracle Database |
-| Development and deployment | Git, XAMPP, GitHub Pages, Render |
+| Web interfaces | React, React Router, HTML, CSS, Tailwind CSS, Bootstrap, Jinja templates |
+| Backend and databases | Node.js, Express, Flask, SQL, PL/SQL, MariaDB, MongoDB, Oracle Database |
+| Development and deployment | Git, Vite, XAMPP, GitHub Pages, Render, MongoDB Atlas |
 
 My [MCA lab work](https://github.com/Ohil09/MCA) includes database exercises, object-oriented programming, and web technology labs.
 
